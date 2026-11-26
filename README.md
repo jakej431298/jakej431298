@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Jake Julius
+### Aspiring Electrical & Computer Engineer
 
-<!--
-**jakej431298/jakej431298** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school student interested in electrical engineering, computer architecture, embedded systems, and artificial intelligence.
 
-Here are some ideas to get you started:
+I enjoy exploring how software and hardware work together, developing technical projects, and investigating ways to make computing systems more efficient.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- Electrical and Computer Engineering
+- FPGA and Digital Logic Design
+- Computer Architecture
+- Artificial Intelligence and Machine Learning
+- Embedded Systems
+- Sustainable Computing
+
+### Technologies
+- Python
+- Java
+- C++
+- Verilog
+- PyTorch
+- Git / GitHub
+
+### Featured Projects
+- **[FPGA vs. GPU: AI Inference Efficiency](https://github.com/jakej431298/fpga-vs-gpu-mnist)**
+  Independent research investigating the tradeoffs between GPU and FPGA architectures through neural network development, hardware simulation, and performance analysis.
+  - [View Research Repository](https://github.com/jakej431298/fpga-vs-gpu-mnist)
+  - [View Engineering Portfolio Code](https://github.com/jakej431298/engineering-portfolio)
+
+### Portfolio
+Explore my engineering projects, independent research, and technical development:
+- GitHub: [engineering-portfolio](https://github.com/jakej431298/engineering-portfolio)
