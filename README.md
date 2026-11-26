@@ -29,5 +29,5 @@ I enjoy exploring how software and hardware work together, developing technical 
 
 ### Live Portfolio
 Explore my interactive engineering projects, research data, and hardware logs:
-- **Live Website:** [Jake Julius | Engineering Portfolio](https://silicon-vs-synapse.lovable.app)
+- **Live Website:** [Jake Julius | Engineering Portfolio](https://jakejulius-portfolio.vercel.app)
 - **Website Source Code:** [engineering-portfolio](https://github.com/jakej431298/engineering-portfolio)
