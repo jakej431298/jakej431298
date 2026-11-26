@@ -27,6 +27,7 @@ I enjoy exploring how software and hardware work together, developing technical 
   - [View Research Repository](https://github.com/jakej431298/fpga-vs-gpu-mnist)
   - [View Engineering Portfolio Code](https://github.com/jakej431298/engineering-portfolio)
 
-### Portfolio
-Explore my engineering projects, independent research, and technical development:
-- GitHub: [engineering-portfolio](https://github.com/jakej431298/engineering-portfolio)
+### Live Portfolio
+Explore my interactive engineering projects, research data, and hardware logs:
+- **Live Website:** [Jake Julius | Engineering Portfolio](https://silicon-vs-synapse.lovable.app)
+- **Website Source Code:** [engineering-portfolio](https://github.com/jakej431298/engineering-portfolio)
